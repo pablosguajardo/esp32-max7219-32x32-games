@@ -231,7 +231,6 @@ Menu Items:
 - Level system
 - Countdown timer
 - Sound effects
-- Mini-map toggle
 - Game Over screen
 - Pause system
 - Only re-renders when movement occurs (performance optimized)
